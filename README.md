@@ -1,20 +1,21 @@
 # Academic Assignments
 
-A collection of academic assignments, programming exercises, and practical projects completed during my Bachelor's degree in Computer Science at Amran University.
+A curated archive of academic assignments, programming exercises, and practical projects completed during a Bachelor's degree in Computer Science at **Amran University**.
 
-This repository serves as a personal learning reference and a record of my academic work. It documents programming concepts, algorithms, tools, and computer science topics I studied and practiced throughout my university journey.
+This repository serves as a personal reference and structured record of programming fundamentals, algorithms, data analysis, software engineering, and security topics practiced throughout university coursework.
 
-## 🎯 Repository Purpose
+---
 
-The main goals of this repository are:
+## Repository Purpose
 
-- Documenting academic assignments and practical programming exercises.
-- Keeping a personal reference for concepts and techniques learned during university.
-- Demonstrating practical experience with different programming languages and computer science topics.
-- Tracking my learning progress and preserving the work I completed during my studies.
-- Connecting theoretical concepts with practical implementations.
+- Document academic assignments and practical programming exercises.
+- Maintain a clear reference for core computer science concepts and implementations.
+- Showcase hands-on experience across multiple languages, paradigms, and tools.
+- Preserve coursework artifacts and connect theory with working code.
 
-## 📂 Repository Structure
+---
+
+## Repository Structure
 
 ```text
 Academic-Assignments/
@@ -72,124 +73,41 @@ Academic-Assignments/
 │   └── Algorithm-Analysis-Project-Documentation.pdf
 │
 ├── Dart-Chapter-Assignments/
-│
 ├── Software-Engineering-Assignments/
-│
 ├── Information-Systems-Security/
-│
 └── AI-Impact-on-Jobs/
 ```
 
-## 📚 Repository Contents
+---
 
-### 1. Python Course Assignments
-**Folder:** `Python-Course-Assignments/`
+## Repository Contents
 
-Programming exercises covering Python fundamentals, problem-solving, and data analysis.
+| # | Module / Folder | Focus & Key Topics | Artifacts Included |
+| :- | :--- | :--- | :--- |
+| 1 | `Python-Course-Assignments/` | Fundamentals, problem-solving, NumPy, Pandas, Matplotlib, Excel I/O | Python scripts + PDF documentation |
+| 2 | `CPP-Lexical-Analyzer-Projects/` | Tokenization, token classification, keywords, identifiers, operators | Basic & Advanced C++ lexers + PDFs |
+| 3 | `Algorithm-Analysis-Project/` | Linear/Binary Search, Merge Sort, Factorial recursion, 0/1 Knapsack | Kotlin sources, screenshots, PDF |
+| 4 | `Dart-Chapter-Assignments/` | Functions, control flow, OOP, classes, inheritance, enums, getters/setters | Chapter exercises |
+| 5 | `Software-Engineering-Assignments/` | SDLC models, waterfall & incremental development, system types, Use Cases | Assignments & Q/A |
+| 6 | `Information-Systems-Security/` | Risk management, OWASP Top 10, core security concepts | Academic assignments |
+| 7 | `AI-Impact-on-Jobs/` | Impact of AI on traditional roles and the future of work | Research assignment |
 
-Topics include:
-- Variables, conditions, loops, and functions.
-- String manipulation and basic problem-solving.
-- NumPy for numerical operations.
-- Pandas for data handling and analysis.
-- Matplotlib for data visualization.
-- Reading and displaying Excel data.
+---
 
-### 2. C++ Lexical Analyzer Projects
-**Folder:** `CPP-Lexical-Analyzer-Projects/`
+## Technologies & Languages
 
-Two educational projects implementing simplified lexical analyzers using C++.
+- **Languages:** Python, C++, Kotlin, Dart, SQL
+- **Data & Visualization:** NumPy, Pandas, Matplotlib
 
-Topics include:
-- Tokenization.
-- Token types and classification.
-- Keywords, identifiers, and operators.
-- Basic lexical analysis concepts.
+---
 
-Each project includes its source code and documentation.
+## Notes & Scope
 
-### 3. Algorithm Analysis Project
-**Folder:** `Algorithm-Analysis-Project/`
+This repository is an academic archive rather than a production software suite. Materials are kept organized to revisit fundamentals, review prior implementations, and document coursework completed during undergraduate studies.
 
-An academic project implemented using Kotlin to practice and understand different algorithm design techniques.
+---
 
-Algorithms covered:
+## Author
 
-**Searching and Sorting**
-- Linear Search
-- Merge Sort
-- Binary Search
-
-**Recursion**
-- Factorial
-
-**Dynamic Programming**
-- 0/1 Knapsack
-
-The project includes separate Kotlin source files, execution screenshots, and PDF documentation.
-
-### 4. Dart Chapter Assignments
-**Folder:** `Dart-Chapter-Assignments/`
-
-Programming exercises covering Dart fundamentals and object-oriented programming.
-
-Topics include:
-- Functions and basic programming.
-- Conditional statements and loops.
-- Classes and objects.
-- Inheritance and enums.
-- Getters and setters.
-
-### 5. Software Engineering Assignments
-**Folder:** `Software-Engineering-Assignments/`
-
-Academic questions, answers, and practical exercises related to software engineering.
-
-Topics include:
-- Software engineering fundamentals.
-- Software process models.
-- Waterfall and incremental development.
-- Software system types.
-- Use Case modeling.
-
-### 6. Information Systems Security
-**Folder:** `Information-Systems-Security/`
-
-Academic assignments covering information systems security.
-
-Topics include:
-- Risk management in information systems.
-- OWASP Top 10 security vulnerabilities.
-- Basic information security concepts.
-
-### 7. AI Impact on Jobs
-**Folder:** `AI-Impact-on-Jobs/`
-
-An academic research assignment discussing the impact of Artificial Intelligence on traditional jobs and the future of work.
-
-## 🛠️ Technologies and Languages
-
-- Python
-- C++
-- Kotlin
-- Dart
-- SQL
-- NumPy
-- Pandas
-- Matplotlib
-
-## 📖 Learning and Reference
-
-This repository is not intended to be a collection of production-ready software.
-
-It is a record of academic learning, practical exercises, and university assignments.
-
-I maintain these materials as a personal reference to revisit concepts, review previous implementations, and demonstrate the knowledge and practical experience gained during my Computer Science studies.
-
-## 👨‍🎓 Author
-
-**Ahmed Ali Aldhmshi**
-
-Bachelor of Computer Science  
-Faculty of Engineering – Amran University  
-Graduation Year: 2026
+**Ahmed Ali Aldhmshi**  
+Bachelor of Computer Science — Faculty of Engineering, Amran University (Graduation Year: 2026)
